@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+
+# DVC – derived data (managed by DVC cache, not git)
+data/clean/
+data/transformed/
+data/features/
+
+# uv
+.uv/
